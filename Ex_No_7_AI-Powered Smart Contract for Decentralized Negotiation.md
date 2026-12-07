@@ -1,4 +1,6 @@
 # Experiment 7: AI-Powered Smart Contract for Decentralized Negotiation
+# Name: Mohamed Muzammil T
+# Reg No: 212225100027
 # Aim:
 # To create a smart contract that integrates AI logic for automated negotiation in decentralized commerce. The contract adjusts price and conditions dynamically based on real-time market trends using an on-chain AI model.
 
@@ -95,12 +97,15 @@ contract AIPoweredNegotiation {
 
 # Expected Output:
 Buyers submit offers, and the contract auto-negotiates the price.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fe7e8b19-b296-4a0d-b62b-2cbb24717875" />
 
 
 If the buyer’s offer is fair, the deal is executed.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9b8564ce-9ad9-44a6-8b5d-6b4e7f9cb24a" />
 
 
 If the offer is too low, the contract suggests a counteroffer.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/75f18d86-6c39-4ea0-92b7-04583327a1c2" />
 
 
 
@@ -117,5 +122,5 @@ Can be extended to AI oracles for real-time market data.
 Inspired by AI-enhanced commerce and eBay-like decentralized auctions.
 
 # RESULT:
-
+Thus the experiment to create a smart contract that integrates AI logic for automated negotiation in decentralized commerce has been successfully completed and the output is verified.
 
